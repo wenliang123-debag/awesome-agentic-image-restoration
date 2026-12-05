@@ -9,7 +9,7 @@ Papers, benchmarks, and tools for agents that restore, enhance, or upscale image
 
 [Restoration](#agentic-low-level-vision) · [Benchmarks](#benchmarks--datasets) · [Toolboxes](#toolboxes--platforms) · [Contributing](#contributing)
 
-**32 papers** · [Paper notes and figures](docs/paper-notes.md) · [October verification record](docs/verification-2026-10-25.md)
+**33 papers** · [Paper notes and figures](docs/paper-notes.md) · [October verification record](docs/verification-2026-10-25.md)
 
 Preprint and submission labels do not indicate acceptance. A dash in the Code column means no code link is listed.
 
@@ -25,6 +25,7 @@ Newest first within each year, by publication month or original arXiv posting da
 |---|---|---|---|
 | AURA: An Autonomous Retouching Agent with Photographic Visual Thinking<br>Shuaizheng Liu *et al.* | NeurIPS 2026 † | [NeurIPS](https://neurips.cc/virtual/2026/poster/148451) · [Author page](https://web.comp.polyu.edu.hk/cslzhang/) | — |
 | OPERA: An Agent for Image Restoration with End-to-End Planning–Execution Optimization<br>Feng Zhu *et al.* | NeurIPS 2026 | [NeurIPS](https://neurips.cc/virtual/2026/poster/149311) · [arXiv](https://arxiv.org/abs/2605.22104) · [PDF](https://arxiv.org/pdf/2605.22104) | [Code](https://github.com/xsyshuishui/Opera) |
+| Compression as an Action: Agentic Joint Restoration and Compression for Degraded Images<br>Jonas Brenig, Radu Timofte<br>Treats compression as a restoration action and selects codec settings by balancing bitrate and image quality. | Preprint 2026 | [arXiv](https://arxiv.org/abs/2611.39683) · [HTML](https://arxiv.org/html/2611.39683v1) | — |
 | SIR-Agent: Skill-Augmented Image Restoration Agent with Recursive Self-Improvement<br>Yijian Wang *et al.* | Preprint 2026 | [arXiv](https://arxiv.org/abs/2611.27285) · [HTML](https://arxiv.org/html/2611.27285v1) | — |
 | PrismRestore: A Compact Restoration Toolbox for Agentic Image Restoration<br>Zhaocheng Yu *et al.* | Preprint 2026 | [arXiv](https://arxiv.org/abs/2611.24915) · [HTML](https://arxiv.org/html/2611.24915v1) | — |
 | RecurIR: Learning When and How to Revise Restoration Policies via Recursive Self-Improvement<br>Hu Gao *et al.* | Preprint 2026 | [arXiv](https://arxiv.org/abs/2611.18006) · [HTML](https://arxiv.org/html/2611.18006v1) | — |
