@@ -4,6 +4,10 @@ Companion to the [paper catalog](../README.md). Figures are linked from their or
 
 ## Agentic Low-Level Vision
 
+- [GoLoIR: A Global-to-Local Image Restoration Agent with Closed-Loop Mixture-of-Skills Evolution](https://arxiv.org/abs/2612.16716): Combines global restoration and targeted residual repair with a skill graph updated from matched trajectory comparisons.
+
+- [SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play](https://arxiv.org/abs/2612.11545): Trains a multi-round photo retouching agent through self-play with a competitor that observes intermediate editing trajectories.
+
 - [Multi-Agent Image Restoration (MAIR)](https://arxiv.org/abs/2503.09403) · [MAIR framework](https://arxiv.org/html/2503.09403v1/x2.png) · [Figure source](https://villa.jianzhang.tech/publication/200604/)
 
 - [Hybrid Agents for Image Restoration (HybridAgent)](https://arxiv.org/abs/2503.10120) · [HybridAgent framework](https://arxiv.org/html/2503.10120v1/extracted/6276715/images/agent.png) · [Figure source](https://arxiv.org/abs/2503.10120)
